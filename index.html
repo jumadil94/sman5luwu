@@ -1,0 +1,1197 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SMAN 5 Luwu - Website Resmi Sekolah</title>
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Animate On Scroll (AOS) CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/style.css">
+   
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNavLinks" data-bs-offset="110" tabindex="0"
+    data-editorial-theme="classic-ink" data-color-mode="light">
+
+    <!-- Topbar Informasi Sekolah (Desktop) -->
+    <div class="edu-topbar d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-4">
+                <span><i class="bi bi-geo-alt me-1"></i>Jambu, Kec. Bajo, Kab. Luwu, Sulawesi Selatan</span>
+                <span><i class="bi bi-clock me-1"></i>Senin–Jumat: 07.00–15.30 WITA</span>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+                <span>Pilih Gaya:</span>
+                <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none"
+                    data-theme-option="classic-ink" onclick="setEditorialTheme('classic-ink')">Classic</button>
+                <span>•</span>
+                <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none" data-theme-option="warm-sand"
+                    onclick="setEditorialTheme('warm-sand')">Sand</button>
+                <span>•</span>
+                <button type="button" class="btn btn-link btn-sm p-0 text-decoration-none"
+                    data-theme-option="pine-editorial" onclick="setEditorialTheme('pine-editorial')">Pine</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Editorial Floating Glass Navbar -->
+    <nav id="editorialNavbar" class="navbar navbar-expand-lg bg-body-tertiary edu-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#beranda">
+                <span class="edu-brand-mark">
+                    <i class="bi bi-mortarboard-fill"></i>
+                </span>
+                <span class="lh-1">
+                    <span class="d-block">SMAN 5 LUWU</span>
+                    <small class="fw-normal" style="color: var(--ed-muted); font-size: 0.75rem;">Unggul &amp;
+                        Berkarakter</small>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul id="mainNavLinks" class="navbar-nav mx-auto my-2 my-lg-0 gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#beranda">Beranda</a>
+                    </li>
+
+                    <!-- Multilevel Dropdown: Profil -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#profil" role="button" data-bs-toggle="dropdown"
+                            data-bs-auto-close="outside" aria-expanded="false">
+                            <span>Profil</span>
+                            <i class="bi bi-chevron-down chevron-icon"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#profil"><i
+                                        class="bi bi-journal-text opacity-75"></i> Sejarah &amp; Identitas</a></li>
+                            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#profil"><i
+                                        class="bi bi-compass opacity-75"></i> Visi, Misi &amp; Nilai</a></li>
+                            <li class="dropdown-submenu">
+                                <a class="dropdown-item d-flex align-items-center justify-content-between submenu-toggle"
+                                    href="#pimpinan">
+                                    <span class="d-flex align-items-center gap-2"><i
+                                            class="bi bi-people opacity-75"></i> Sumber Daya Manusia</span>
+                                    <i class="bi bi-chevron-down chevron-icon"></i>
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#pimpinan">Kepala Sekolah &amp; Wakil</a></li>
+                                    <li><a class="dropdown-item" href="#direktori-guru">Direktori Guru</a></li>
+                                    <li class="dropdown-submenu">
+                                        <a class="dropdown-item d-flex align-items-center justify-content-between submenu-toggle"
+                                            href="#direktori-guru">
+                                            <span>Tenaga Kependidikan</span>
+                                            <i class="bi bi-chevron-down chevron-icon"></i>
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item" href="#direktori-guru">Tata Usaha &amp;
+                                                    Administrasi</a></li>
+                                            <li><a class="dropdown-item" href="#direktori-guru">Laboratorium &amp;
+                                                    Pustakawan</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item d-flex align-items-center gap-2" href="#profil"><i
+                                        class="bi bi-award opacity-75"></i> Akreditasi &amp; Prestasi</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Megamenu: Akademik -->
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle" href="#akademik" role="button" data-bs-toggle="dropdown"
+                            data-bs-auto-close="outside" aria-expanded="false">
+                            <span>Akademik</span>
+                            <i class="bi bi-chevron-down chevron-icon"></i>
+                        </a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4">
+                                    <div class="col-lg-4">
+                                        <h6 class="dropdown-header text-uppercase fw-bold px-2 mb-2">Program Peminatan
+                                        </h6>
+                                        <a href="#akademik" class="edu-mega-item">
+                                            <span class="edu-mega-icon bg-primary-subtle text-primary"><i
+                                                    class="bi bi-cpu"></i></span>
+                                            <div>
+                                                <div class="fw-semibold">Sains &amp; Teknologi</div>
+                                                <small class="d-block">Riset ilmiah, laboratorium, dan kompetisi
+                                                    sains.</small>
+                                            </div>
+                                        </a>
+                                        <a href="#akademik" class="edu-mega-item">
+                                            <span class="edu-mega-icon bg-warning-subtle text-warning-emphasis"><i
+                                                    class="bi bi-globe2"></i></span>
+                                            <div>
+                                                <div class="fw-semibold">Sosial &amp; Humaniora</div>
+                                                <small class="d-block">Ekonomi, kajian sosial, dan kepemimpinan
+                                                    publik.</small>
+                                            </div>
+                                        </a>
+                                        <a href="#akademik" class="edu-mega-item">
+                                            <span class="edu-mega-icon bg-success-subtle text-success"><i
+                                                    class="bi bi-book"></i></span>
+                                            <div>
+                                                <div class="fw-semibold">Bahasa &amp; Budaya</div>
+                                                <small class="d-block">Literasi, bahasa asing, dan seni budaya.</small>
+                                            </div>
+                                        </a>
+                                    </div>
+
+                                    <div class="col-lg-4">
+                                        <h6 class="dropdown-header text-uppercase fw-bold px-2 mb-2">Layanan Akademik
+                                        </h6>
+                                        <a href="#akademik" class="edu-mega-item">
+                                            <span class="edu-mega-icon bg-info-subtle text-info-emphasis"><i
+                                                    class="bi bi-laptop"></i></span>
+                                            <div>
+                                                <div class="fw-semibold">E-Learning &amp; CBT</div>
+                                                <small class="d-block">Materi pelajaran digital dan evaluasi
+                                                    daring.</small>
+                                            </div>
+                                        </a>
+                                        <a href="#akademik" class="edu-mega-item">
+                                            <span class="edu-mega-icon bg-danger-subtle text-danger"><i
+                                                    class="bi bi-journals"></i></span>
+                                            <div>
+                                                <div class="fw-semibold">Perpustakaan Digital</div>
+                                                <small class="d-block">Katalog buku, e-book, dan arsip karya
+                                                    tulis.</small>
+                                            </div>
+                                        </a>
+                                        <a href="#akademik" class="edu-mega-item">
+                                            <span class="edu-mega-icon bg-secondary-subtle text-secondary-emphasis"><i
+                                                    class="bi bi-calendar-event"></i></span>
+                                            <div>
+                                                <div class="fw-semibold">Kalender Akademik</div>
+                                                <small class="d-block">Jadwal semester, ujian, dan agenda resmi.</small>
+                                            </div>
+                                        </a>
+                                    </div>
+
+                                    <div class="col-lg-4">
+                                        <div class="edu-mega-box h-100 d-flex flex-column justify-content-between">
+                                            <div>
+                                                <span class="badge text-bg-primary mb-2">PPDB 2026/2027</span>
+                                                <h6 class="fw-bold mb-2">Pendaftaran Peserta Didik Baru</h6>
+                                                <p class="small mb-3" style="color: var(--ed-muted);">
+                                                    Simulasi pendaftaran daring dan pengecekan status seleksi calon
+                                                    siswa baru.
+                                                </p>
+                                            </div>
+                                            <div class="d-flex flex-wrap gap-2">
+                                                <a href="#ppdb" class="btn btn-edu-action">Daftar PPDB</a>
+                                                <a href="#kesiswaan" class="btn btn-outline-secondary">Galeri
+                                                    Kegiatan</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kesiswaan">Kesiswaan</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#berita">Berita</a>
+                    </li>
+                </ul>
+
+                <div
+                    class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-2 mt-2 mt-lg-0">
+                    <!-- Pemilih Tema Khusus Mobile & Tablet (< 992px) -->
+                    <div class="mobile-theme-box d-lg-none mb-1">
+                        <div class="small fw-semibold mb-2" style="color: var(--ed-muted);">
+                            <i class="bi bi-palette me-1"></i>Pilih Gaya Warna
+                        </div>
+                        <div class="d-flex flex-wrap gap-2">
+                            <button type="button" class="theme-pill-btn active" data-theme-option="classic-ink"
+                                onclick="setEditorialTheme('classic-ink')">
+                                <span class="theme-dot" style="background-color: #1d4ed8;"></span> Classic
+                            </button>
+                            <button type="button" class="theme-pill-btn" data-theme-option="warm-sand"
+                                onclick="setEditorialTheme('warm-sand')">
+                                <span class="theme-dot" style="background-color: #b45309;"></span> Sand
+                            </button>
+                            <button type="button" class="theme-pill-btn" data-theme-option="pine-editorial"
+                                onclick="setEditorialTheme('pine-editorial')">
+                                <span class="theme-dot" style="background-color: #047857;"></span> Pine
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Sosial Media Khusus Mobile & Tablet (< 992px) -->
+                    <div class="mobile-theme-box d-lg-none mb-2">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <span class="small fw-semibold" style="color: var(--ed-muted);">
+                                <i class="bi bi-share me-1"></i>Media Sosial
+                            </span>
+                            <div class="d-flex align-items-center gap-2">
+                                <a href="#beranda" class="edu-social-pill social-ig" aria-label="Instagram"><i
+                                        class="bi bi-instagram"></i></a>
+                                <a href="#beranda" class="edu-social-pill social-yt" aria-label="YouTube"><i
+                                        class="bi bi-youtube"></i></a>
+                                <a href="#beranda" class="edu-social-pill social-tt" aria-label="TikTok"><i
+                                        class="bi bi-tiktok"></i></a>
+                                <a href="#beranda" class="edu-social-pill social-fb" aria-label="Facebook"><i
+                                        class="bi bi-facebook"></i></a>
+                                <a href="#ppdb" class="edu-social-pill social-wa" aria-label="WhatsApp"><i
+                                        class="bi bi-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <button id="colorModeBtn" type="button" class="btn-edu-icon" title="Mode Terang/Gelap"
+                            aria-label="Mode Terang/Gelap">
+                            <i class="bi bi-moon-stars"></i>
+                        </button>
+                        <a href="#ppdb" class="btn btn-edu-action flex-grow-1 flex-lg-grow-0 text-center">Portal
+                            PPDB</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================================================
+         FLOATING SIDENAV SOSIAL MEDIA (Desktop >= 992px)
+         ======================================================================== -->
+    <aside class="social-sidenav" aria-label="Media Sosial Sekolah">
+        <a href="#beranda" class="social-sidenav-item social-ig" title="Instagram SMAN 5 Luwu"><i
+                class="bi bi-instagram"></i><span>Instagram</span></a>
+        <a href="#beranda" class="social-sidenav-item social-yt" title="YouTube Channel"><i
+                class="bi bi-youtube"></i><span>YouTube</span></a>
+        <a href="#beranda" class="social-sidenav-item social-tt" title="TikTok Sekolah"><i
+                class="bi bi-tiktok"></i><span>TikTok</span></a>
+        <a href="#beranda" class="social-sidenav-item social-fb" title="Facebook Resmi"><i
+                class="bi bi-facebook"></i><span>Facebook</span></a>
+        <a href="#ppdb" class="social-sidenav-item social-wa" title="WhatsApp Layanan PPDB"><i
+                class="bi bi-whatsapp"></i><span>WhatsApp</span></a>
+    </aside>
+
+    <!-- ========================================================================
+         SECTION 1: BERANDA (Editorial Bento & Visual Spotlight)
+         ======================================================================== -->
+    <section id="beranda" class="full-section hero-editorial">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Kolom Kiri: Headline Editorial + CTA + Strip Statistik -->
+                <div class="col-lg-7" data-aos="fade-up">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                        <span class="edu-badge-soft">
+                            <i class="bi bi-patch-check-fill"></i> Akreditasi A Unggul
+                        </span>
+                        <span class="badge rounded-pill border fw-medium px-3 py-2"
+                            style="color: var(--ed-muted); border-color: var(--ed-border) !important; background-color: var(--ed-bg);">
+                            Sekolah Penggerak • Kurikulum Merdeka
+                        </span>
+                    </div>
+
+                    <h1 class="display-4 fw-bold lh-sm mb-3">
+                        Mencetak Generasi <span class="hero-highlight-word">Cerdas</span>, Kritis, dan Berkarakter
+                        Global
+                    </h1>
+
+                    <p class="lead mb-4" style="color: var(--ed-muted); max-width: 600px;">
+                        Ekosistem pendidikan menengah yang memadukan riset sains, literasi digital, penguasaan bahasa
+                        asing, serta pembinaan kepemimpinan berintegritas.
+                    </p>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+                        <a href="#ppdb" class="btn btn-edu-action btn-lg px-4 shadow-sm">
+                            Daftar PPDB 2026/2027 <i class="bi bi-arrow-up-right ms-1"></i>
+                        </a>
+                        <a href="#akademik" class="btn btn-outline-secondary btn-lg px-4">
+                            <i class="bi bi-grid me-1"></i> Eksplorasi Jurusan
+                        </a>
+                    </div>
+
+                    <!-- Strip Metrik Ringkas -->
+                    <div class="hero-stat-strip shadow-sm">
+                        <div class="row g-3 text-center text-sm-start align-items-center">
+                            <div class="col-sm-4 hero-stat-divider">
+                                <div
+                                    class="d-flex align-items-center justify-content-center justify-content-sm-start gap-2">
+                                    <span class="fs-3 fw-bold" style="color: var(--ed-accent);">98%</span>
+                                    <small class="lh-sm" style="color: var(--ed-muted);">Serapan PTN &amp;<br>Kampus
+                                        Favorit</small>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 hero-stat-divider">
+                                <div
+                                    class="d-flex align-items-center justify-content-center justify-content-sm-start gap-2">
+                                    <span class="fs-3 fw-bold" style="color: var(--ed-accent);">45+</span>
+                                    <small class="lh-sm" style="color: var(--ed-muted);">Medali Olimpiade<br>&amp; Riset
+                                        Nasional</small>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div
+                                    class="d-flex align-items-center justify-content-center justify-content-sm-start gap-2">
+                                    <span class="fs-3 fw-bold" style="color: var(--ed-accent);">1:18</span>
+                                    <small class="lh-sm" style="color: var(--ed-muted);">Rasio Pendampingan<br>Guru
+                                        &amp; Siswa</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Bento Card Visual Showcase -->
+                <div class="col-lg-5" data-aos="fade-left" data-aos-delay="120">
+                    <div class="hero-bento-stage">
+                        <!-- Kartu Poster Utama -->
+                        <div class="hero-main-poster mb-3">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <span class="hero-poster-pill">
+                                    <i class="bi bi-broadcast"></i> Penerimaan Siswa Baru Dibuka
+                                </span>
+                                <span class="small opacity-75 font-monospace">TA 2026/2027</span>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="display-6 mb-2"><i class="bi bi-mortarboard-fill"></i></div>
+                                <h3 class="fw-bold mb-2">Beasiswa Prestasi &amp; Kelas Riset Unggulan</h3>
+                                <p class="small opacity-75 mb-0">
+                                    Jalur seleksi Akademik, Non-Akademik, Zonasi, dan Afirmasi dengan pemantauan
+                                    verifikasi berkas secara daring.
+                                </p>
+                            </div>
+
+                            <div
+                                class="d-flex align-items-center justify-content-between pt-3 border-top border-white border-opacity-25">
+                                <div class="small">
+                                    <span class="d-block opacity-75">Gelombang I</span>
+                                    <strong>1 Des 2026 – 28 Feb 2027</strong>
+                                </div>
+                                <a href="#ppdb" class="btn btn-light btn-sm fw-semibold px-3 rounded-pill">
+                                    Simulasi <i class="bi bi-chevron-right"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Dua Kartu Bento Kecil di Bawah Poster -->
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <a href="#kesiswaan" class="hero-floating-chip d-block text-decoration-none h-100">
+                                    <div class="d-flex align-items-center gap-2 mb-1">
+                                        <span class="edu-mega-icon bg-primary-subtle text-primary"
+                                            style="width:34px;height:34px;min-width:34px;">
+                                            <i class="bi bi-cpu"></i>
+                                        </span>
+                                        <span class="fw-bold small">24 Ekskul</span>
+                                    </div>
+                                    <small class="d-block" style="color: var(--ed-muted); font-size: 0.78rem;">
+                                        Robotika, KIR, Teater, hingga Basket.
+                                    </small>
+                                </a>
+                            </div>
+
+                            <div class="col-6">
+                                <a href="#berita" class="hero-floating-chip d-block text-decoration-none h-100">
+                                    <div class="d-flex align-items-center gap-2 mb-1">
+                                        <span class="edu-mega-icon bg-success-subtle text-success"
+                                            style="width:34px;height:34px;min-width:34px;">
+                                            <i class="bi bi-trophy"></i>
+                                        </span>
+                                        <span class="fw-bold small">Emas Nasional</span>
+                                    </div>
+                                    <small class="d-block" style="color: var(--ed-muted); font-size: 0.78rem;">
+                                        Inovasi Energi Terbarukan 2026.
+                                    </small>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GetWaves.io Divider 1 -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path class="wave-fill-panel"
+                d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z">
+            </path>
+        </svg>
+    </div>
+
+    <!-- ========================================================================
+         SECTION 2: PROFIL SEKOLAH (Full Viewport)
+         ======================================================================== -->
+    <section id="profil" class="full-section section-alt">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 680px;" data-aos="fade-up">
+                <span class="edu-badge-soft mb-2">Tentang Kami</span>
+                <h2 class="display-6 fw-bold mb-3">Profil &amp; Identitas SMAN 5 Luwu</h2>
+                <p style="color: var(--ed-muted);">
+                    Berdiri sejak 1998 sebagai institusi pendidikan menengah atas yang berfokus pada keseimbangan
+                    intelektual, etika, dan kepemimpinan.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="edu-card p-4 h-100">
+                        <div class="edu-brand-mark mb-3"><i class="bi bi-compass"></i></div>
+                        <h5 class="fw-bold">Visi &amp; Misi</h5>
+                        <p class="mb-0" style="color: var(--ed-muted);">
+                            Mewujudkan ekosistem pembelajaran adaptif yang melahirkan pembelajar sepanjang hayat dengan
+                            integritas tinggi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="edu-card p-4 h-100">
+                        <div class="edu-brand-mark mb-3"><i class="bi bi-people"></i></div>
+                        <h5 class="fw-bold">Pendidik Tersertifikasi</h5>
+                        <p class="mb-0" style="color: var(--ed-muted);">
+                            Didukung 68 tenaga pendidik berpengalaman dengan 42% lulusan magister pendidikan dan
+                            pengajar praktik nasional.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="edu-card p-4 h-100">
+                        <div class="edu-brand-mark mb-3"><i class="bi bi-building-check"></i></div>
+                        <h5 class="fw-bold">Fasilitas Terpadu</h5>
+                        <p class="mb-0" style="color: var(--ed-muted);">
+                            Laboratorium STEM, studio multimedia, perpustakaan digital, auditorium, serta kawasan hijau
+                            ramah lingkungan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GetWaves.io Divider 2: Profil ke Pimpinan -->
+    <div class="wave-divider section-alt">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path class="wave-fill-bg"
+                d="M0,48L80,58.7C160,69,320,91,480,85.3C640,80,800,48,960,42.7C1120,37,1280,59,1360,69.3L1440,80L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z">
+            </path>
+        </svg>
+    </div>
+
+    <!-- ========================================================================
+         SECTION 2B: PIMPINAN, GURU & PERANGKAT SEKOLAH
+         ======================================================================== -->
+    <section id="pimpinan" class="full-section">
+        <div class="container">
+            <div class="text-center mx-auto mb-4" style="max-width: 680px;" data-aos="fade-up">
+                <span class="edu-badge-soft mb-2">Struktur Organisasi</span>
+                <h2 class="display-6 fw-bold mb-2">Pimpinan &amp; Perangkat Sekolah</h2>
+                <p style="color: var(--ed-muted);">
+                    Pilih kartu bernomor di bagian bawah untuk melihat profil Kepala Sekolah, Wakil Kepala Sekolah, dan
+                    Koordinator Tata Usaha.
+                </p>
+            </div>
+
+            <!-- Panggung Utama Spotlight -->
+            <div class="leadership-wrapper mx-auto" data-aos="fade-up" data-aos-delay="100">
+                <div id="leadershipStage" class="leadership-stage"
+                    style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #1d4ed8 100%);">
+                    <!-- Dekorasi Siluet / Ikon Latar -->
+                    <div class="leadership-bg-icon" id="leadBgIcon">
+                        <i class="bi bi-person-badge"></i>
+                    </div>
+
+                    <!-- Foto Potret Pimpinan -->
+                    <img id="leadPhoto" src="https://randomuser.me/api/portraits/men/52.jpg"
+                        onerror="this.src='https://ui-avatars.com/api/?name=Ahmad+Fauzi&background=1d4ed8&color=fff&size=256'"
+                        alt="Dr. H. Ahmad Fauzi, M.Pd." class="leadership-portrait" />
+
+                    <!-- Konten Teks Spotlight -->
+                    <div class="leadership-content">
+                        <span class="leadership-pill mb-3" id="leadBadge">01 • Pimpinan Utama</span>
+                        <h2 class="display-5 fw-bold text-white mb-2" id="leadName">Dr. H. Ahmad Fauzi, M.Pd.</h2>
+
+                        <!-- Baris Metadata ala Cinematic UI -->
+                        <div class="leadership-meta d-flex flex-wrap align-items-center gap-2 gap-md-3 mb-3"
+                            id="leadMeta">
+                            <span class="fw-semibold text-white">Kepala Sekolah</span>
+                            <span class="opacity-50">|</span>
+                            <span>Masa Bakti 2024–2028</span>
+                            <span class="opacity-50">|</span>
+                            <span>Manajemen Pendidikan</span>
+                            <span class="opacity-50">|</span>
+                            <span class="text-warning"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                    class="bi bi-star-fill"></i></span>
+                        </div>
+
+                        <p class="leadership-desc mb-0" id="leadDesc">
+                            Memimpin perumusan kebijakan strategis sekolah, pengembangan mutu kurikulum riset, serta
+                            kemitraan perguruan tinggi nasional dan internasional.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5 Kartu Thumbnail Bernomor (01 - 05) -->
+                <div class="leadership-thumbs-grid" id="leadershipThumbs" role="tablist"
+                    aria-label="Daftar Pimpinan Sekolah">
+                    <button type="button" class="lead-thumb-card active" data-lead-index="0"
+                        style="--thumb-bg: linear-gradient(135deg, #1e3a8a, #2563eb);">
+                        <i class="bi bi-person-badge lead-thumb-icon"></i>
+                        <span class="lead-thumb-num">01</span>
+                        <span class="lead-thumb-role">Kepala Sekolah</span>
+                    </button>
+
+                    <button type="button" class="lead-thumb-card" data-lead-index="1"
+                        style="--thumb-bg: linear-gradient(135deg, #065f46, #10b981);">
+                        <i class="bi bi-journal-bookmark-fill lead-thumb-icon"></i>
+                        <span class="lead-thumb-num">02</span>
+                        <span class="lead-thumb-role">Wakasek Kurikulum</span>
+                    </button>
+
+                    <button type="button" class="lead-thumb-card" data-lead-index="2"
+                        style="--thumb-bg: linear-gradient(135deg, #92400e, #f59e0b);">
+                        <i class="bi bi-people-fill lead-thumb-icon"></i>
+                        <span class="lead-thumb-num">03</span>
+                        <span class="lead-thumb-role">Wakasek Kesiswaan</span>
+                    </button>
+
+                    <button type="button" class="lead-thumb-card" data-lead-index="3"
+                        style="--thumb-bg: linear-gradient(135deg, #3730a3, #6366f1);">
+                        <i class="bi bi-building-gear lead-thumb-icon"></i>
+                        <span class="lead-thumb-num">04</span>
+                        <span class="lead-thumb-role">Wakasek Sarpras &amp; Humas</span>
+                    </button>
+
+                    <button type="button" class="lead-thumb-card" data-lead-index="4"
+                        style="--thumb-bg: linear-gradient(135deg, #881337, #e11d48);">
+                        <i class="bi bi-folder-check lead-thumb-icon"></i>
+                        <span class="lead-thumb-num">05</span>
+                        <span class="lead-thumb-role">Kepala Tata Usaha</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Direktori Guru & Tenaga Kependidikan -->
+            <div id="direktori-guru" class="mt-5 pt-4" data-aos="fade-up">
+                <div
+                    class="d-flex flex-column flex-lg-row justify-content-between align-items-md-center align-items-lg-end gap-3 mb-4">
+                    <div class="text-md-center text-lg-start">
+                        <span class="edu-badge-soft mb-2"><i class="bi bi-mortarboard"></i> Direktori Pendidik &amp;
+                            Staf</span>
+                        <h3 class="h4 fw-bold mb-1">Guru Mata Pelajaran &amp; Tenaga Kependidikan</h3>
+                        <p class="small mb-0" style="color: var(--ed-muted);">Tenaga pengajar tersertifikasi dan staf
+                            pendukung layanan akademik SMAN 5 Luwu .</p>
+                    </div>
+
+                    <div class="d-flex flex-wrap justify-content-md-center justify-content-lg-end gap-2"
+                        id="teacherFilterGroup" role="group" aria-label="Filter Direktori Guru">
+                        <button type="button" class="gallery-filter-btn active" data-teacher-filter="all">Semua
+                            (12)</button>
+                        <button type="button" class="gallery-filter-btn" data-teacher-filter="Guru MIPA">Guru
+                            MIPA</button>
+                        <button type="button" class="gallery-filter-btn"
+                            data-teacher-filter="Bahasa &amp; Sosial">Bahasa &amp; Sosial</button>
+                        <button type="button" class="gallery-filter-btn" data-teacher-filter="BK &amp; Karakter">BK
+                            &amp; Karakter</button>
+                        <button type="button" class="gallery-filter-btn" data-teacher-filter="Seni &amp; Olahraga">Seni
+                            &amp; Olahraga</button>
+                        <button type="button" class="gallery-filter-btn"
+                            data-teacher-filter="Tenaga Kependidikan">Tendik &amp; Staf</button>
+                    </div>
+                </div>
+
+                <div class="row g-3 g-md-4" id="teachersGridContainer"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GetWaves.io Divider 3: Pimpinan ke Akademik -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path class="wave-fill-panel"
+                d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z">
+            </path>
+        </svg>
+    </div>
+
+    <!-- ========================================================================
+         SECTION 3: AKADEMIK (Full Viewport)
+         ======================================================================== -->
+    <section id="akademik" class="full-section section-alt">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 680px;" data-aos="fade-up">
+                <span class="edu-badge-soft mb-2">Kurikulum &amp; Peminatan</span>
+                <h2 class="display-6 fw-bold mb-3">Program Akademik Unggulan</h2>
+                <p style="color: var(--ed-muted);">
+                    Kurikulum Merdeka yang diperkaya dengan kelas riset, persiapan olimpiade sains, serta penguasaan
+                    bahasa asing.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="zoom-in-up" data-aos-delay="0">
+                    <div class="edu-card p-4 h-100">
+                        <span class="badge bg-primary-subtle text-primary mb-3">Peminatan 01</span>
+                        <h4 class="fw-bold mb-2">Sains &amp; Teknologi</h4>
+                        <p style="color: var(--ed-muted);">
+                            Pendalaman Matematika, Fisika, Kimia, Biologi, dan Informatika berbasis eksperimen
+                            laboratorium dan proyek rekayasa.
+                        </p>
+                        <ul class="list-unstyled small mb-0" style="color: var(--ed-muted);">
+                            <li class="mb-1"><i class="bi bi-check2-circle text-primary me-2"></i>Klub Olimpiade Sains
+                                (OSN)</li>
+                            <li><i class="bi bi-check2-circle text-primary me-2"></i>Kelas Pemrograman &amp; Robotika
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="zoom-in-up" data-aos-delay="120">
+                    <div class="edu-card p-4 h-100">
+                        <span class="badge bg-warning-subtle text-warning-emphasis mb-3">Peminatan 02</span>
+                        <h4 class="fw-bold mb-2">Sosial &amp; Humaniora</h4>
+                        <p style="color: var(--ed-muted);">
+                            Kajian Ekonomi, Sosiologi, Geografi, dan Sejarah dengan pendekatan studi kasus lapangan dan
+                            kewirausahaan muda.
+                        </p>
+                        <ul class="list-unstyled small mb-0" style="color: var(--ed-muted);">
+                            <li class="mb-1"><i class="bi bi-check2-circle text-warning me-2"></i>Inkubator Bisnis
+                                Pelajar</li>
+                            <li><i class="bi bi-check2-circle text-warning me-2"></i>Model United Nations (MUN)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="zoom-in-up" data-aos-delay="240">
+                    <div class="edu-card p-4 h-100">
+                        <span class="badge bg-success-subtle text-success mb-3">Peminatan 03</span>
+                        <h4 class="fw-bold mb-2">Bahasa &amp; Budaya</h4>
+                        <p style="color: var(--ed-muted);">
+                            Penguatan literasi akademik, Bahasa Inggris, Jepang, dan Jerman, serta apresiasi seni
+                            pertunjukan nusantara.
+                        </p>
+                        <ul class="list-unstyled small mb-0" style="color: var(--ed-muted);">
+                            <li class="mb-1"><i class="bi bi-check2-circle text-success me-2"></i>Sertifikasi Kemampuan
+                                Bahasa</li>
+                            <li><i class="bi bi-check2-circle text-success me-2"></i>Redaksi Majalah &amp; Podcast
+                                Sekolah</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GetWaves.io Divider 4 -->
+    <div class="wave-divider section-alt">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path class="wave-fill-bg"
+                d="M0,32L60,42.7C120,53,240,75,360,80C480,85,600,75,720,64C840,53,960,43,1080,48C1200,53,1320,75,1380,85.3L1440,96L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z">
+            </path>
+        </svg>
+    </div>
+
+    <!-- ========================================================================
+         SECTION 4: KESISWAAN & GALERI KEGIATAN INTERAKTIF (Full Viewport)
+         ======================================================================== -->
+    <section id="kesiswaan" class="full-section">
+        <div class="container">
+            <div class="d-flex flex-column flex-lg-row justify-content-between align-items-md-center align-items-lg-end mb-4 gap-3"
+                data-aos="fade-up">
+                <div class="text-md-center text-lg-start">
+                    <span class="edu-badge-soft mb-2">Pengembangan Diri &amp; Dokumentasi</span>
+                    <h2 class="display-6 fw-bold mb-1">Galeri Kegiatan Kesiswaan</h2>
+                    <p class="mb-0" style="color: var(--ed-muted);">Klik kartu kegiatan untuk melihat detail
+                        dokumentasi, pembina, dan capaian siswa.</p>
+                </div>
+
+                <!-- Filter Kategori Galeri -->
+                <div class="d-flex flex-wrap justify-content-md-center justify-content-lg-end flex-shrink-0 gap-2"
+                    role="group" aria-label="Filter Galeri Kegiatan">
+                    <button type="button" class="gallery-filter-btn active" data-filter="all">Semua</button>
+                    <button type="button" class="gallery-filter-btn" data-filter="sains">Sains &amp; Riset</button>
+                    <button type="button" class="gallery-filter-btn" data-filter="seni">Seni &amp; Budaya</button>
+                    <button type="button" class="gallery-filter-btn" data-filter="olahraga">Olahraga &amp;
+                        Kepanduan</button>
+                </div>
+            </div>
+
+            <div class="row g-4" id="galleryGrid">
+                <!-- Item 1 -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="sains" data-aos="fade-up" data-aos-delay="0">
+                    <div class="edu-card gallery-card h-100" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                        data-title="Ekspo Robotika &amp; IoT Pelajar" data-category="Sains &amp; Riset"
+                        data-date="14 Oktober 2026" data-location="Auditorium Utama SMAN 5 Luwu"
+                        data-desc="Pameran 18 prototipe otomasi pertanian cerdas dan sistem pemantauan kualitas udara berbasis mikrokontroler karya anggota Klub Karya Ilmiah Remaja (KIR).">
+                        <div class="gallery-visual" style="background: linear-gradient(135deg, #1d4ed8, #0ea5e9);">
+                            <i class="bi bi-robot"></i>
+                            <span class="gallery-zoom-tag"><i class="bi bi-arrows-fullscreen me-1"></i>Lihat
+                                Detail</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-primary-subtle text-primary mb-2">Sains &amp; Riset</span>
+                            <h5 class="fw-bold mb-1">Ekspo Robotika &amp; IoT Pelajar</h5>
+                            <p class="small mb-0" style="color: var(--ed-muted);">Pameran prototipe otomasi dan inovasi
+                                teknologi siswa kelas X–XII.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="seni" data-aos="fade-up" data-aos-delay="80">
+                    <div class="edu-card gallery-card h-100" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                        data-title="Pentas Teater &amp; Musik Tradisi Nusantara" data-category="Seni &amp; Budaya"
+                        data-date="28 Oktober 2026" data-location="Panggung Terbuka Cendekia"
+                        data-desc="Kolaborasi sanggar tari, paduan suara, dan teater sekolah dalam memperingati Bulan Bahasa dan Sumpah Pemuda yang dihadiri lebih dari 600 penonton.">
+                        <div class="gallery-visual" style="background: linear-gradient(135deg, #b45309, #f59e0b);">
+                            <i class="bi bi-music-note-beamed"></i>
+                            <span class="gallery-zoom-tag"><i class="bi bi-arrows-fullscreen me-1"></i>Lihat
+                                Detail</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Seni &amp; Budaya</span>
+                            <h5 class="fw-bold mb-1">Pentas Teater &amp; Musik Nusantara</h5>
+                            <p class="small mb-0" style="color: var(--ed-muted);">Pertunjukan seni kolaboratif
+                                memperingati Bulan Bahasa dan Sumpah Pemuda.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="olahraga" data-aos="fade-up"
+                    data-aos-delay="160">
+                    <div class="edu-card gallery-card h-100" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                        data-title="Cendekia Cup: Turnamen Basket Antar-SMA" data-category="Olahraga &amp; Kepanduan"
+                        data-date="9 November 2026" data-location="GOR Indoor SMAN 5 Luwu"
+                        data-desc="Kompetisi bola basket tahunan yang diikuti 24 tim pelajar se-provinsi dengan menjunjung sportivitas dan solidaritas antar-sekolah.">
+                        <div class="gallery-visual" style="background: linear-gradient(135deg, #047857, #10b981);">
+                            <i class="bi bi-trophy-fill"></i>
+                            <span class="gallery-zoom-tag"><i class="bi bi-arrows-fullscreen me-1"></i>Lihat
+                                Detail</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-success-subtle text-success mb-2">Olahraga &amp; Kepanduan</span>
+                            <h5 class="fw-bold mb-1">Cendekia Cup Basket Antar-SMA</h5>
+                            <p class="small mb-0" style="color: var(--ed-muted);">Turnamen olahraga tahunan yang
+                                mempertemukan 24 tim pelajar terbaik.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="sains" data-aos="fade-up" data-aos-delay="0">
+                    <div class="edu-card gallery-card h-100" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                        data-title="Kemah Riset Lingkungan &amp; Observasi Astronomi" data-category="Sains &amp; Riset"
+                        data-date="15 November 2026" data-location="Kawasan Ekowisata Pegunungan"
+                        data-desc="Pengamatan benda langit menggunakan teleskop reflektor serta pengambilan sampel keanekaragaman hayati oleh siswa peminatan Sains.">
+                        <div class="gallery-visual" style="background: linear-gradient(135deg, #312e81, #4f46e5);">
+                            <i class="bi bi-stars"></i>
+                            <span class="gallery-zoom-tag"><i class="bi bi-arrows-fullscreen me-1"></i>Lihat
+                                Detail</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-primary-subtle text-primary mb-2">Sains &amp; Riset</span>
+                            <h5 class="fw-bold mb-1">Kemah Riset &amp; Observasi Astronomi</h5>
+                            <p class="small mb-0" style="color: var(--ed-muted);">Praktik lapangan pengamatan langit
+                                malam dan ekologi pegunungan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="seni" data-aos="fade-up" data-aos-delay="80">
+                    <div class="edu-card gallery-card h-100" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                        data-title="Pameran Fotografi &amp; Jurnalistik Visual" data-category="Seni &amp; Budaya"
+                        data-date="22 November 2026" data-location="Galeri Lobi Utama Sekolah"
+                        data-desc="Kurasi 50 karya foto dokumenter kehidupan sosial dan arsitektur kota hasil bidikan ekstrakurikuler Fotografi &amp; Sinematografi.">
+                        <div class="gallery-visual" style="background: linear-gradient(135deg, #9f1239, #f43f5e);">
+                            <i class="bi bi-camera-fill"></i>
+                            <span class="gallery-zoom-tag"><i class="bi bi-arrows-fullscreen me-1"></i>Lihat
+                                Detail</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-danger-subtle text-danger mb-2">Seni &amp; Budaya</span>
+                            <h5 class="fw-bold mb-1">Pameran Fotografi &amp; Jurnalistik</h5>
+                            <p class="small mb-0" style="color: var(--ed-muted);">Ekshibisi visual bertema kearifan
+                                lokal karya komunitas sinematografi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="col-md-6 col-lg-4 gallery-item" data-category="olahraga" data-aos="fade-up"
+                    data-aos-delay="160">
+                    <div class="edu-card gallery-card h-100" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                        data-title="Latihan Gabungan PMR &amp; Simulasi Tanggap Bencana"
+                        data-category="Olahraga &amp; Kepanduan" data-date="30 November 2026"
+                        data-location="Lapangan Upacara SMAN 5 Luwu"
+                        data-desc="Pelatihan pertolongan pertama gawat darurat dan manajemen evakuasi mandiri bekerja sama dengan relawan PMI setempat.">
+                        <div class="gallery-visual" style="background: linear-gradient(135deg, #0f766e, #14b8a6);">
+                            <i class="bi bi-heart-pulse-fill"></i>
+                            <span class="gallery-zoom-tag"><i class="bi bi-arrows-fullscreen me-1"></i>Lihat
+                                Detail</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="badge bg-info-subtle text-info-emphasis mb-2">Olahraga &amp; Kepanduan</span>
+                            <h5 class="fw-bold mb-1">Simulasi Tanggap Darurat &amp; PMR</h5>
+                            <p class="small mb-0" style="color: var(--ed-muted);">Pembekalan kesiapsiagaan bencana dan
+                                pertolongan pertama bagi siswa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GetWaves.io Divider 5 -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path class="wave-fill-panel"
+                d="M0,96L80,85.3C160,75,320,53,480,53.3C640,53,800,75,960,80C1120,85,1280,75,1360,69.3L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z">
+            </path>
+        </svg>
+    </div>
+
+    <!-- ========================================================================
+         SECTION 5: BERITA & AGENDA (Full Viewport)
+         ======================================================================== -->
+    <section id="berita" class="full-section section-alt">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5 gap-3"
+                data-aos="fade-up">
+                <div>
+                    <span class="edu-badge-soft mb-2">Kabar Terkini</span>
+                    <h2 class="display-6 fw-bold mb-0">Berita &amp; Pengumuman Sekolah</h2>
+                </div>
+                <a href="#ppdb" class="btn btn-outline-secondary">Info Pendaftaran PPDB</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <article class="edu-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between small mb-2" style="color: var(--ed-muted);">
+                                <span><i class="bi bi-calendar3 me-1"></i>5 Des 2026</span>
+                                <span class="fw-semibold" style="color: var(--ed-accent);">Prestasi</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">Tim Riset Siswa Raih Medali Emas Inovasi Energi Terbarukan</h5>
+                            <p class="small" style="color: var(--ed-muted);">
+                                Karya purwarupa panel surya portabel karya siswa kelas XI berhasil meraih penghargaan
+                                tertinggi tingkat nasional.
+                            </p>
+                        </div>
+                        <a href="#berita" class="text-decoration-none fw-semibold small"
+                            style="color: var(--ed-accent);">
+                            Baca selengkapnya <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
+                    <article class="edu-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between small mb-2" style="color: var(--ed-muted);">
+                                <span><i class="bi bi-calendar3 me-1"></i>28 Nov 2026</span>
+                                <span class="fw-semibold" style="color: var(--ed-accent);">Akademik</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">Jadwal Penilaian Akhir Semester Ganjil Tahun Ajaran 2026/2027</h5>
+                            <p class="small" style="color: var(--ed-muted);">
+                                Informasi teknis pelaksanaan evaluasi berbasis komputer (CBT) dan tata tertib peserta
+                                ujian semester ganjil.
+                            </p>
+                        </div>
+                        <a href="#berita" class="text-decoration-none fw-semibold small"
+                            style="color: var(--ed-accent);">
+                            Baca selengkapnya <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="240">
+                    <article class="edu-card p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between small mb-2" style="color: var(--ed-muted);">
+                                <span><i class="bi bi-calendar3 me-1"></i>19 Nov 2026</span>
+                                <span class="fw-semibold" style="color: var(--ed-accent);">Kesiswaan</span>
+                            </div>
+                            <h5 class="fw-bold mb-2">Gelar Karya Projek Penguatan Profil Pelajar Pancasila (P5)</h5>
+                            <p class="small" style="color: var(--ed-muted);">
+                                Pameran kewirausahaan lokal, pertunjukan teater budaya, dan diskusi publik bersama orang
+                                tua siswa.
+                            </p>
+                        </div>
+                        <a href="#berita" class="text-decoration-none fw-semibold small"
+                            style="color: var(--ed-accent);">
+                            Baca selengkapnya <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GetWaves.io Divider 6 -->
+    <div class="wave-divider section-alt">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path class="wave-fill-bg"
+                d="M0,48L120,58.7C240,69,480,91,720,85.3C960,80,1200,48,1320,32L1440,16L1440,120L1320,120C1200,120,960,120,720,120C480,120,240,120,120,120L0,120Z">
+            </path>
+        </svg>
+    </div>
+
+    <!-- ========================================================================
+         SECTION 6: FORMULIR SIMULASI PENDAFTARAN PPDB & FOOTER
+         ======================================================================== -->
+    <section id="ppdb" class="full-section pb-4">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <!-- Kolom Kiri: Alur & Persyaratan PPDB -->
+                <div class="col-lg-5" data-aos="fade-right">
+                    <span class="edu-badge-soft mb-2">PPDB 2026/2027</span>
+                    <h2 class="display-6 fw-bold mb-3">Portal Pendaftaran Siswa Baru</h2>
+                    <p class="mb-4" style="color: var(--ed-muted);">
+                        Lakukan simulasi pendaftaran daring untuk mendapatkan nomor registrasi calon peserta didik dan
+                        pantau status verifikasi berkas secara langsung.
+                    </p>
+
+                    <div class="edu-card p-4 mb-3">
+                        <h6 class="fw-bold mb-3"><i class="bi bi-list-check me-2"
+                                style="color: var(--ed-accent);"></i>Alur Pendaftaran Online</h6>
+                        <ol class="small ps-3 mb-0" style="color: var(--ed-muted);">
+                            <li class="mb-2">Isi biodata calon siswa, asal SMP/MTs, dan nilai rata-rata rapor.</li>
+                            <li class="mb-2">Pilih jalur seleksi (Prestasi Akademik, Non-Akademik, atau Zonasi).</li>
+                            <li class="mb-2">Simpan <strong>Nomor Registrasi PPDB</strong> yang muncul setelah
+                                pengiriman formulir.</li>
+                            <li>Gunakan tab <em>Cek Status Seleksi</em> untuk memantau hasil verifikasi panitia.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Tab Formulir Simulasi & Cek Status -->
+                <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+                    <div class="edu-card p-4 p-md-5">
+                        <ul class="nav nav-pills mb-4 gap-2" id="ppdbTab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="daftar-tab" data-bs-toggle="pill"
+                                    data-bs-target="#daftar-pane" type="button" role="tab">
+                                    <i class="bi bi-pencil-square me-1"></i> Formulir Pendaftaran
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="cek-tab" data-bs-toggle="pill" data-bs-target="#cek-pane"
+                                    type="button" role="tab">
+                                    <i class="bi bi-search me-1"></i> Cek Status Seleksi
+                                </button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content" id="ppdbTabContent">
+                            <!-- Tab 1: Form Pendaftaran -->
+                            <div class="tab-pane fade show active" id="daftar-pane" role="tabpanel">
+                                <form id="ppdbForm" novalidate>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="namaSiswa" class="form-label small fw-semibold">Nama Lengkap
+                                                Calon Siswa *</label>
+                                            <input type="text" class="form-control edu-form-control" id="namaSiswa"
+                                                placeholder="Contoh: Andi Pratama" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="nisnSiswa" class="form-label small fw-semibold">NISN (10 Digit)
+                                                *</label>
+                                            <input type="text" class="form-control edu-form-control" id="nisnSiswa"
+                                                maxlength="10" pattern="[0-9]{10}" placeholder="0091234567" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="asalSekolah" class="form-label small fw-semibold">Asal Sekolah
+                                                (SMP/MTs) *</label>
+                                            <input type="text" class="form-control edu-form-control" id="asalSekolah"
+                                                placeholder="SMP Negeri 1 Bajo" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="jalurPpdb" class="form-label small fw-semibold">Jalur
+                                                Pendaftaran *</label>
+                                            <select class="form-select edu-form-control" id="jalurPpdb" required>
+                                                <option value="">Pilih jalur seleksi...</option>
+                                                <option value="Prestasi Akademik">Prestasi Akademik (Rapor/OSN)</option>
+                                                <option value="Prestasi Non-Akademik">Prestasi Non-Akademik
+                                                    (Seni/Olahraga)</option>
+                                                <option value="Zonasi Reguler">Zonasi Reguler</option>
+                                                <option value="Afirmasi">Afirmasi / KIP</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="peminatanPilihan" class="form-label small fw-semibold">Minat
+                                                Program Studi *</label>
+                                            <select class="form-select edu-form-control" id="peminatanPilihan" required>
+                                                <option value="Sains &amp; Teknologi">Sains &amp; Teknologi</option>
+                                                <option value="Sosial &amp; Humaniora">Sosial &amp; Humaniora</option>
+                                                <option value="Bahasa &amp; Budaya">Bahasa &amp; Budaya</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="nilaiRapor" class="form-label small fw-semibold">Rata-rata Nilai
+                                                Rapor (Sem 1–5) *</label>
+                                            <input type="number" step="0.01" min="60" max="100"
+                                                class="form-control edu-form-control" id="nilaiRapor"
+                                                placeholder="88.50" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="waOrtu" class="form-label small fw-semibold">Nomor WhatsApp
+                                                Aktif Orang Tua/Siswa *</label>
+                                            <input type="tel" class="form-control edu-form-control" id="waOrtu"
+                                                placeholder="0812xxxxxxxx" required>
+                                        </div>
+                                        <div class="col-12 pt-2">
+                                            <button type="submit" class="btn btn-edu-action w-100 py-2">
+                                                <i class="bi bi-send-check me-1"></i> Kirim Simulasi Pendaftaran
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+
+                                <!-- Bukti Registrasi Hasil Simulasi -->
+                                <div id="ppdbSuccessBox" class="alert alert-success mt-4 mb-0 d-none" role="alert">
+                                    <div class="d-flex justify-content-between align-items-start gap-2">
+                                        <div>
+                                            <h6 class="fw-bold mb-1"><i
+                                                    class="bi bi-check-circle-fill me-1"></i>Simulasi Pendaftaran
+                                                Berhasil!</h6>
+                                            <p class="small mb-2">Simpan kode registrasi berikut untuk mengecek status
+                                                seleksi Anda:</p>
+                                            <div class="p-2 px-3 rounded bg-white text-dark border d-inline-block fw-bold font-monospace"
+                                                id="generatedRegCode">
+                                                PPDB-2026-0000
+                                            </div>
+                                            <div class="small mt-2" id="generatedSummary"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 2: Cek Status Seleksi -->
+                            <div class="tab-pane fade" id="cek-pane" role="tabpanel">
+                                <form id="cekStatusForm" class="mb-3">
+                                    <label for="inputCekKode" class="form-label small fw-semibold">Masukkan Nomor
+                                        Registrasi atau NISN</label>
+                                    <div class="input-group">
+                                        <input type="text" class="form-control edu-form-control" id="inputCekKode"
+                                            placeholder="Contoh: PPDB-2026-1024 atau 0091234567" required>
+                                        <button class="btn btn-edu-action" type="submit">Periksa Status</button>
+                                    </div>
+                                    <div class="form-text" style="color: var(--ed-muted);">
+                                        Coba masukkan kode simulasi Anda atau kode contoh <code>PPDB-2026-1024</code>.
+                                    </div>
+                                </form>
+
+                                <div id="statusResultBox" class="d-none p-3 rounded-3 border"
+                                    style="background-color: var(--ed-panel);"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="pt-4 mt-5 border-top"
+                style="border-color: var(--ed-border) !important; color: var(--ed-muted);">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 pb-3">
+                    <div class="text-center text-md-start">
+                        <div class="fw-bold" style="color: var(--ed-text);">SMAN 5 Luwu </div>
+                        <small>Jambu, Kec. Bajo, Kab. Luwu, Sulawesi Selatan • (0471) 123456</small>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-2" aria-label="Tautan Media Sosial Footer">
+                        <a href="#beranda" class="edu-social-pill social-ig" title="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="#beranda" class="edu-social-pill social-yt" title="YouTube"><i
+                                class="bi bi-youtube"></i></a>
+                        <a href="#beranda" class="edu-social-pill social-tt" title="TikTok"><i
+                                class="bi bi-tiktok"></i></a>
+                        <a href="#beranda" class="edu-social-pill social-fb" title="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="#ppdb" class="edu-social-pill social-wa" title="WhatsApp PPDB"><i
+                                class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="text-center text-md-start small pt-3 border-top"
+                    style="border-color: var(--ed-border) !important;">
+                    © 2026 SMAN 5 Luwu . Hak Cipta Dilindungi.
+                </div>
+            </footer>
+        </div>
+    </section>
+
+    <!-- ========================================================================
+         MODAL LIGHTBOX DETAIL GALERI KESISWAAN
+         ======================================================================== -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content edu-modal-content">
+                <div class="modal-header border-bottom" style="border-color: var(--ed-border) !important;">
+                    <div>
+                        <span class="badge bg-primary-subtle text-primary mb-1"
+                            id="galleryModalCategory">Kategori</span>
+                        <h5 class="modal-title fw-bold" id="galleryModalTitle">Judul Kegiatan</h5>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="d-flex flex-wrap gap-3 small mb-3" style="color: var(--ed-muted);">
+                        <span><i class="bi bi-calendar3 me-1"></i><span id="galleryModalDate">-</span></span>
+                        <span><i class="bi bi-geo-alt me-1"></i><span id="galleryModalLocation">-</span></span>
+                    </div>
+                    <p class="mb-0" id="galleryModalDesc" style="color: var(--ed-text); line-height: 1.65;"></p>
+                </div>
+                <div class="modal-footer border-top" style="border-color: var(--ed-border) !important;">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================================
+         TOMBOL TOP-UP (SCROLL TO TOP)
+         ======================================================================== -->
+    <button id="scrollTopBtn" type="button" class="scroll-top-btn" title="Kembali ke atas" aria-label="Kembali ke atas">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+
+    <!-- Animate On Scroll (AOS) JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script src="assets/app.js"></script>
+
+   
+</body>
+
+</html>
